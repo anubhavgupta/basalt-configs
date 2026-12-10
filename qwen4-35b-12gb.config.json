@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "D:/models/qwe4-35b/Qwen4-35B-A3B-NVFP4.basalt",
+      "gpu": "0",
+      "kv": "int8",
+      "max-context": 409600,
+      "vision": "dynamic"
+    }
+  ],
+  "engine": {
+    "resident-experts": true,
+    "ple-io": "direct",
+    "vram-reserve-mib": 256
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080
+  }
+}
